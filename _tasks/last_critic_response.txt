@@ -1,0 +1,85 @@
+### Resumen de las revisiones y correcciones:
+
+1. **Rutas Incorrectas en HTML**:
+   - El archivo `index.html` hace referencia a un script que no existe: `<script src="scripts.js"></script>`.
+   - La ruta correcta debería ser `<script src="src/scripts/scripts.js"></script>`.
+
+2. **Imports Faltantes en JavaScript**:
+   - En el archivo `faq.js`, se hace referencia a elementos con las clases `.faq-item`, `.faq-question`, y `.faq-answer`. Estos elementos no están presentes en el HTML proporcionado, por lo que hay un desacuerdo entre el HTML y los scripts.
+
+3. **Variables No Definidas**:
+   - En `feature_comparison.js`, se hace referencia a una clase `.toggle-features` y `.features-table`. Estas clases también no están presentes en el HTML proporcionado.
+
+4. **Archivos Referenciados pero No Creados**:
+   - El archivo `src/scripts/scripts.js` no existe. Se debería crear este archivo para contener la lógica general de la página.
+
+5. **Correcciones en Rutas y Archivos**:
+   - Crear un archivo `src/scripts/scripts.js`.
+   - Asegurar que las rutas de los scripts en `index.html` sean correctas.
+   - Verificar que las clases utilizadas en los scripts estén presentes en el HTML.
+
+### Correcciones Realizadas:
+
+1. **Corregir la ruta del archivo `scripts.js`**:
+   ```html
+   <!-- index.html -->
+   <!DOCTYPE html>
+   <html lang="es">
+   <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Analytics Dashboard</title>
+       <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+       <link rel="stylesheet" href="styles.css">
+   </head>
+   <body>
+       <!-- Header, Hero, Pricing, Features, FAQ Sections -->
+       
+       <!-- Footer Section -->
+       <footer class="footer">
+           <div class="footer-content">
+               <p>&copy; 2023 Analytics Dashboard. Todos los derechos reservados.</p>
+               <button class="cta-button subscribe-btn">Subscribe</button>
+               <button class="cta-button contact-btn">Contact Us</button>
+               <button class="cta-button buy-now-btn">Buy Now</button>
+           </div>
+       </footer>
+
+       <!-- Scripts -->
+       <script src="src/scripts/faq.js"></script>
+       <script src="src/scripts/feature_comparison.js"></script>
+       <script src="src/scripts/stripe_integration.js"></script>
+       <script src="src/scripts/scripts.js"></script> <!-- Corrected path -->
+   </body>
+   </html>
+   ```
+
+2. **Crear el archivo `src/scripts/scripts.js`**:
+   ```javascript
+   // src/scripts/scripts.js
+
+   console.log("General landing page script loaded");
+   ```
+
+3. **Asegurar que las clases utilizadas en los scripts estén presentes en el HTML**:
+   - Asumiendo que se agregarán las siguientes estructuras para `.faq-item`, `.faq-question`, y `.faq-answer`:
+     ```html
+     <!-- FAQ Section -->
+     <div class="faq-section">
+         <div class="faq-item">
+             <div class="faq-question">¿Qué es el Analytics Dashboard?</div>
+             <div class="faq-answer">El Analytics Dashboard es una herramienta para analizar datos...</div>
+         </div>
+         <!-- More FAQ items -->
+     </div>
+     ```
+   - Asumiendo que se agregarán las siguientes estructuras para `.toggle-features` y `.features-table`:
+     ```html
+     <!-- Feature Comparison Section -->
+     <button class="toggle-features">Toggle Features</button>
+     <table class="features-table hidden">
+         <!-- Table content -->
+     </table>
+     ```
+
+Con estos cambios, el proyecto debería funcionar correctamente sin errores críticos. Asegúrate de agregar las estructuras HTML necesarias para que los scripts funcione adecuadamente.
