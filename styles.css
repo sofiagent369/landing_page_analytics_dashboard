@@ -1,48 +1,49 @@
 /* ... existing styles ... */
 
-/* FAQ Section */
-.faq {
+/* Features Section */
+.features {
     padding: 6rem 2rem;
     background-color: var(--secondary-color);
     margin-bottom: 4rem;
     box-shadow: 0 4px 8px var(--shadow-color);
 }
 
-.faq-item {
-    border-bottom: 1px solid var(--text-light);
-    overflow: hidden;
+.toggle-features {
+    margin-bottom: 1.5rem;
+    padding: 1rem 2rem;
+    font-size: 1.25rem;
+    color: white;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 0.375rem;
+    cursor: pointer;
     transition: background-color 0.3s ease;
 }
 
-.faq-question {
-    padding: 2rem;
-    font-size: 1.5rem;
-    color: var(--text-dark);
-    cursor: pointer;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.faq-answer {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.3s ease-out;
-    padding: 0 2rem;
-    font-size: 1.25rem;
-    color: var(--text-light);
-    opacity: 0.8;
-}
-
-.faq-item.active .faq-question {
+.toggle-features:hover {
     background-color: var(--primary-hover);
 }
 
-.faq-item.active .faq-answer {
-    max-height: none;
+.features-table {
+    width: 100%;
+    border-collapse: collapse;
 }
 
-/* Responsive Design */
-@media (max-width: 768px) {
-    /* ... existing media queries ... */
+.features-table th, .features-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--text-light);
+}
+
+.features-table th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.features-table tbody tr:nth-child(even) {
+    background-color: var(--secondary-color-light);
+}
+
+.hidden {
+    display: none;
 }

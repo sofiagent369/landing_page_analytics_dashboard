@@ -11,6 +11,10 @@
     {
       "content": "Agente ⚛️ Experto Frontend completó: Implementar hero section. Archivos: index.html, styles.css",
       "timestamp": "2026-06-24T04:49:35.953356"
+    },
+    {
+      "content": "Agente ⚛️ Experto Frontend completó: Implementar FAQ accordion. Archivos: src/scripts/faq.js, styles.css, index.html",
+      "timestamp": "2026-06-24T05:10:07.097288"
     }
   ],
   "decisions": [],
@@ -22,6 +26,9 @@
       "index.html",
       "styles.css",
       "src/scripts/faq.js",
+      "styles.css",
+      "index.html",
+      "src/scripts/feature_comparison.js",
       "styles.css",
       "index.html"
     ],

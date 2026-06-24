@@ -1,75 +1,47 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing Page for Analytics Dashboard</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <!-- Header -->
-    <header class="header">
-        <div class="logo">AnalyticsDashboard</div>
-        <nav class="navbar">
-            <ul>
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#cta">Get Started</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero">
-        <div class="hero-content">
-            <h1>Welcome to Analytics Dashboard</h1>
-            <p>Unlock insights with our powerful analytics tools.</p>
-            <button class="cta-button">Get Started Now</button>
-        </div>
-    </section>
-
-    <!-- Pricing Section -->
-    <section id="pricing" class="pricing">
-        <h2>Pricing Plans</h2>
-        <!-- Pricing table will be added here -->
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <h2>Features Comparison</h2>
-        <!-- Feature comparison will be added here -->
-    </section>
-
-    <!-- FAQ Section -->
-    <section id="faq" class="faq">
-        <h2>Frequently Asked Questions</h2>
-        <div class="faq-item">
-            <div class="faq-question">What is Analytics Dashboard?</div>
-            <div class="faq-answer">Analytics Dashboard is a powerful tool for data analysis.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-question">How much does it cost?</div>
-            <div class="faq-answer">Pricing varies based on your needs. Contact us for more details.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-question">Is there a free trial?</div>
-            <div class="faq-answer">Yes, we offer a 14-day free trial to new users.</div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section id="cta" class="cta">
-        <button class="cta-button">Get Started Now</button>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>&copy; 2026 Analytics Dashboard. All rights reserved.</p>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="scripts/faq.js"></script>
-</body>
-</html>
+<!-- Features Section -->
+<section id="features" class="features">
+    <h2>Features Comparison</h2>
+    <button class="toggle-features">View Feature Comparison Table</button>
+    <table class="features-table hidden">
+        <thead>
+            <tr>
+                <th>Feature</th>
+                <th>Basic Plan</th>
+                <th>Premium Plan</th>
+                <th>Enterprise Plan</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Data Storage</td>
+                <td>10GB</td>
+                <td>50GB</td>
+                <td>Unlimited</td>
+            </tr>
+            <tr>
+                <td>Real-time Analytics</td>
+                <td>Yes</td>
+                <td>Yes</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>Custom Dashboards</td>
+                <td>No</td>
+                <td>Limited</td>
+                <td>Unlimited</td>
+            </tr>
+            <tr>
+                <td>API Access</td>
+                <td>No</td>
+                <td>No</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>24/7 Support</td>
+                <td>No</td>
+                <td>Yes</td>
+                <td>Yes</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
