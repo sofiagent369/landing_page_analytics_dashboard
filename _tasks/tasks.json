@@ -1,0 +1,178 @@
+{
+  "tasks": [
+    {
+      "id": "task_001",
+      "title": "Crear estructura HTML básica",
+      "description": "Crear index.html con layout básico: header con logo y navegación, secciones principales para hero, pricing, features, FAQ, CTA y footer.",
+      "assigned_to": "frontend_expert",
+      "status": "in_progress",
+      "priority": 1,
+      "dependencies": [],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.880081",
+      "started_at": "2026-06-24T04:34:25.364051",
+      "completed_at": null
+    },
+    {
+      "id": "task_002",
+      "title": "Diseñar estilos CSS globales",
+      "description": "Crear styles.css con estilo global: color scheme, font family (Inter de Google Fonts), layout general, responsive design.",
+      "assigned_to": "ui_expert",
+      "status": "pending",
+      "priority": 2,
+      "dependencies": [
+        "task_001"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.880081",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_003",
+      "title": "Implementar hero section",
+      "description": "Diseñar y implementar la sección hero con imagen de fondo, título principal, subtitulo y botones CTA animados.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 3,
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.895780",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_004",
+      "title": "Implementar pricing table interactiva",
+      "description": "Crear pricing_table.js con lógica para una tabla de precios interactiva: cambio de plan, hover effects.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 3,
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.895780",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_005",
+      "title": "Implementar FAQ accordion",
+      "description": "Crear faq.js con lógica para un acordeón FAQ: expandir/colapsar preguntas, estilos CSS adicionales.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 3,
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.895780",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_006",
+      "title": "Implementar feature comparison table",
+      "description": "Diseñar y crear feature_comparison.js con tabla de comparación de características: diferencias entre planes, estilos CSS adicionales.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 3,
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.911891",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_007",
+      "title": "Implementar footer con CTA animados",
+      "description": "Diseñar y implementar el footer con botones CTA animados: subscribe button, contact us.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 3,
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.925748",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_008",
+      "title": "Integración Stripe checkout mockup",
+      "description": "Crear stripe_integration.js con una simulación de integración con Stripe checkout: botón CTA 'Buy Now' que simula la redirección a Stripe.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 4,
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.927763",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_009",
+      "title": "Optimizar imágenes y recursos",
+      "description": "Optimizar todas las imágenes utilizadas en el proyecto para mejorar la velocidad de carga.",
+      "assigned_to": "tools_api_agent",
+      "status": "pending",
+      "priority": 5,
+      "dependencies": [
+        "task_003",
+        "task_004",
+        "task_005",
+        "task_006",
+        "task_007"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.927763",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_010",
+      "title": "README y documentación de código",
+      "description": "Crear README.md con descripción del proyecto, instrucciones de instalación, uso y recursos adicionales.",
+      "assigned_to": "writer_agent",
+      "status": "pending",
+      "priority": 6,
+      "dependencies": [
+        "task_003",
+        "task_004",
+        "task_005",
+        "task_006",
+        "task_007",
+        "task_008"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T04:34:23.943486",
+      "started_at": null,
+      "completed_at": null
+    }
+  ],
+  "updated_at": "2026-06-24T04:34:25.364051"
+}

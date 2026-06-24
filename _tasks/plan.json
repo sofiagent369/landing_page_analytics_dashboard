@@ -1,0 +1,114 @@
+{
+  "project_name": "landing_page_analytics_dashboard",
+  "description": "Landing page de producto SaaS para analytics dashboard con pricing table interactiva, FAQ accordion, feature comparison, CTA buttons animados, integración con Stripe checkout (mockup)",
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tasks": [
+    {
+      "title": "Crear estructura HTML básica",
+      "description": "Crear index.html con layout básico: header con logo y navegación, secciones principales para hero, pricing, features, FAQ, CTA y footer.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [],
+      "priority": 1
+    },
+    {
+      "title": "Diseñar estilos CSS globales",
+      "description": "Crear styles.css con estilo global: color scheme, font family (Inter de Google Fonts), layout general, responsive design.",
+      "assigned_to": "ui_expert",
+      "dependencies": [
+        "task_001"
+      ],
+      "priority": 2
+    },
+    {
+      "title": "Implementar hero section",
+      "description": "Diseñar y implementar la sección hero con imagen de fondo, título principal, subtitulo y botones CTA animados.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "Implementar pricing table interactiva",
+      "description": "Crear pricing_table.js con lógica para una tabla de precios interactiva: cambio de plan, hover effects.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "Implementar FAQ accordion",
+      "description": "Crear faq.js con lógica para un acordeón FAQ: expandir/colapsar preguntas, estilos CSS adicionales.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "Implementar feature comparison table",
+      "description": "Diseñar y crear feature_comparison.js con tabla de comparación de características: diferencias entre planes, estilos CSS adicionales.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "Implementar footer con CTA animados",
+      "description": "Diseñar y implementar el footer con botones CTA animados: subscribe button, contact us.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "Integración Stripe checkout mockup",
+      "description": "Crear stripe_integration.js con una simulación de integración con Stripe checkout: botón CTA 'Buy Now' que simula la redirección a Stripe.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "priority": 4
+    },
+    {
+      "title": "Optimizar imágenes y recursos",
+      "description": "Optimizar todas las imágenes utilizadas en el proyecto para mejorar la velocidad de carga.",
+      "assigned_to": "tools_api_agent",
+      "dependencies": [
+        "task_003",
+        "task_004",
+        "task_005",
+        "task_006",
+        "task_007"
+      ],
+      "priority": 5
+    },
+    {
+      "title": "README y documentación de código",
+      "description": "Crear README.md con descripción del proyecto, instrucciones de instalación, uso y recursos adicionales.",
+      "assigned_to": "writer_agent",
+      "dependencies": [
+        "task_003",
+        "task_004",
+        "task_005",
+        "task_006",
+        "task_007",
+        "task_008"
+      ],
+      "priority": 6
+    }
+  ]
+}
