@@ -35,3 +35,11 @@
 .subscribe-btn {
     margin-right: 1rem;
 }
+
+.buy-now-btn {
+    background-color: var(--accent-color);
+}
+
+.buy-now-btn:hover {
+    background-color: var(--accent-hover);
+}
