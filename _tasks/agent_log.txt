@@ -20,3 +20,5 @@
 [2026-06-24 05:04:42] [IN_PROGRESS] task_005: Implementar FAQ accordion
 [2026-06-24 05:10:07] [COMPLETED] task_005: Implementar FAQ accordion
 [2026-06-24 05:10:09] [IN_PROGRESS] task_006: Implementar feature comparison table
+[2026-06-24 05:16:20] [COMPLETED] task_006: Implementar feature comparison table
+[2026-06-24 05:16:22] [IN_PROGRESS] task_007: Implementar footer con CTA animados
