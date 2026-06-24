@@ -7,6 +7,10 @@
     {
       "content": "Agente 🎨 Experto UI/UX completó: Diseñar estilos CSS globales. Archivos: styles.css",
       "timestamp": "2026-06-24T04:42:14.783958"
+    },
+    {
+      "content": "Agente ⚛️ Experto Frontend completó: Implementar hero section. Archivos: index.html, styles.css",
+      "timestamp": "2026-06-24T04:49:35.953356"
     }
   ],
   "decisions": [],
@@ -16,7 +20,10 @@
       "styles.css",
       "scripts.js",
       "index.html",
-      "styles.css"
+      "styles.css",
+      "src/scripts/faq.js",
+      "styles.css",
+      "index.html"
     ],
     "ui_expert": [
       "styles.css"

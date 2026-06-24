@@ -41,6 +41,43 @@
       "title": "Implementar hero section",
       "description": "Diseñar y implementar la sección hero con imagen de fondo, título principal, subtitulo y botones CTA animados.",
       "assigned_to": "frontend_expert",
+      "status": "completed",
+      "priority": 3,
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "output_files": [
+        "index.html",
+        "styles.css"
+      ],
+      "output_summary": "Para implementar la sección hero con imagen de fondo, título principal, subtítulo y botones CTA animados, he realizado las siguientes modificaciones:\n\n1. **Añadido una imagen de fondo a la sección hero**.\n2. **Actualizado los estilos CSS para mejorar el diseño y añadir efectos animados a los botones | Archivos: index.html, styles.css",
+      "created_at": "2026-06-24T04:34:23.895780",
+      "started_at": "2026-06-24T04:42:17.630369",
+      "completed_at": "2026-06-24T04:49:35.942515"
+    },
+    {
+      "id": "task_004",
+      "title": "Implementar pricing table interactiva",
+      "description": "Crear pricing_table.js con lógica para una tabla de precios interactiva: cambio de plan, hover effects.",
+      "assigned_to": "frontend_expert",
+      "status": "failed",
+      "priority": 3,
+      "dependencies": [
+        "task_001",
+        "task_002"
+      ],
+      "output_files": [],
+      "output_summary": "Error de IA: ERROR_AI (Ollama): HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=900)",
+      "created_at": "2026-06-24T04:34:23.895780",
+      "started_at": "2026-06-24T04:49:38.574031",
+      "completed_at": null
+    },
+    {
+      "id": "task_005",
+      "title": "Implementar FAQ accordion",
+      "description": "Crear faq.js con lógica para un acordeón FAQ: expandir/colapsar preguntas, estilos CSS adicionales.",
+      "assigned_to": "frontend_expert",
       "status": "in_progress",
       "priority": 3,
       "dependencies": [
@@ -50,41 +87,7 @@
       "output_files": [],
       "output_summary": "",
       "created_at": "2026-06-24T04:34:23.895780",
-      "started_at": "2026-06-24T04:42:17.630369",
-      "completed_at": null
-    },
-    {
-      "id": "task_004",
-      "title": "Implementar pricing table interactiva",
-      "description": "Crear pricing_table.js con lógica para una tabla de precios interactiva: cambio de plan, hover effects.",
-      "assigned_to": "frontend_expert",
-      "status": "pending",
-      "priority": 3,
-      "dependencies": [
-        "task_001",
-        "task_002"
-      ],
-      "output_files": [],
-      "output_summary": "",
-      "created_at": "2026-06-24T04:34:23.895780",
-      "started_at": null,
-      "completed_at": null
-    },
-    {
-      "id": "task_005",
-      "title": "Implementar FAQ accordion",
-      "description": "Crear faq.js con lógica para un acordeón FAQ: expandir/colapsar preguntas, estilos CSS adicionales.",
-      "assigned_to": "frontend_expert",
-      "status": "pending",
-      "priority": 3,
-      "dependencies": [
-        "task_001",
-        "task_002"
-      ],
-      "output_files": [],
-      "output_summary": "",
-      "created_at": "2026-06-24T04:34:23.895780",
-      "started_at": null,
+      "started_at": "2026-06-24T05:04:42.664933",
       "completed_at": null
     },
     {
@@ -180,5 +183,5 @@
       "completed_at": null
     }
   ],
-  "updated_at": "2026-06-24T04:42:17.630369"
+  "updated_at": "2026-06-24T05:04:44.135927"
 }

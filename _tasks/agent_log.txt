@@ -14,3 +14,7 @@
 [2026-06-24 04:37:53] [IN_PROGRESS] task_002: Diseñar estilos CSS globales
 [2026-06-24 04:42:14] [COMPLETED] task_002: Diseñar estilos CSS globales
 [2026-06-24 04:42:17] [IN_PROGRESS] task_003: Implementar hero section
+[2026-06-24 04:49:35] [COMPLETED] task_003: Implementar hero section
+[2026-06-24 04:49:38] [IN_PROGRESS] task_004: Implementar pricing table interactiva
+[2026-06-24 05:04:40] [FAILED] task_004: Implementar pricing table interactiva
+[2026-06-24 05:04:42] [IN_PROGRESS] task_005: Implementar FAQ accordion
